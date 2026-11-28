@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this repository as below."
+title: "sdg3-social-gradients-policy: data and code for 'Leaving no one behind before 2030: social gradients, configurational pathways and policy priorities for the health Sustainable Development Goal in Sub-Saharan Africa'"
+version: 1.1.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/<github-username>/sdg3-social-gradients-policy"
+abstract: >-
+  Data, code and reproduction tests for an analysis of 48 Sub-Saharan African countries that measures social
+  gradients (slope index of inequality) in 11 SDG 3 indicators across five social determinants, identifies
+  configurations of social conditions sufficient for low under-five mortality and high service coverage with
+  fuzzy-set qualitative comparative analysis, and estimates the annual rate of reduction required by 2030.
+authors:
+  - family-names: "Raji"
+    given-names: "Saheed A."
+    affiliation: "Fire/EMS Department, Prince George's County, Largo, Maryland, United States"
+    orcid: "https://orcid.org/0000-0002-5890-5414"
+  - family-names: "Oladimeji"
+    given-names: "Abolade"
+    affiliation: "Department of Geography and Sociology, Samford University, Birmingham, Alabama, United States"
+    orcid: "https://orcid.org/0000-0003-2028-2191"
+  - family-names: "Demehin"
+    given-names: "Michael"
+    affiliation: "Department of Health and Social Science, London School of Science and Technology, Birmingham, United Kingdom"
+    orcid: "https://orcid.org/0000-0002-2713-9219"
+  - family-names: "Wunude"
+    given-names: "Emmanuel"
+    affiliation: "Department of Geography, University of Lagos, Lagos, Nigeria"
+    orcid: "https://orcid.org/0000-0002-2246-0414"
+keywords:
+  - Social determinants of health
+  - Sustainable Development Goals
+  - health equity
+  - slope index of inequality
+  - fuzzy-set qualitative comparative analysis
+  - Sub-Saharan Africa
+preferred-citation:
+  type: article
+  title: "Leaving no one behind before 2030: social gradients, configurational pathways and policy priorities for the health Sustainable Development Goal in Sub-Saharan Africa"
+  journal: "Journal of Public Health Policy"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: "Raji"
+      given-names: "Saheed A."
+    - family-names: "Oladimeji"
+      given-names: "Abolade"
+    - family-names: "Demehin"
+      given-names: "Michael"
+    - family-names: "Wunude"
+      given-names: "Emmanuel"

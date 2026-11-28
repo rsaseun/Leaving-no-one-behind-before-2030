@@ -1,0 +1,402 @@
+{
+ "LOWU5": {
+  "solutions": {
+   "complex": {
+    "terms": [
+     {
+      "term": "EDU*NOCM*FOOD*INCL",
+      "pattern": "1-111",
+      "consistency": 0.9536859725716436,
+      "raw_coverage": 0.36452497707966386,
+      "cases": "Ghana; Namibia; South Africa; Tanzania",
+      "unique_coverage": 0.08759625045776585
+     },
+     {
+      "term": "NOPOV*NOCM*FOOD*INCL",
+      "pattern": "-1111",
+      "consistency": 0.9002740043338113,
+      "raw_coverage": 0.32871210029024867,
+      "cases": "Gambia, The; Namibia; Senegal; South Africa",
+      "unique_coverage": 0.0786419106800972
+     },
+     {
+      "term": "EDU*NOPOV*NOCM*INCL",
+      "pattern": "111-1",
+      "consistency": 0.9068415533040269,
+      "raw_coverage": 0.29885596220375,
+      "cases": "Comoros; Namibia; South Africa",
+      "unique_coverage": 0.048785772593598516
+     },
+     {
+      "term": "EDU*NOPOV*FOOD*INCL",
+      "pattern": "11-11",
+      "consistency": 0.9627762445326052,
+      "raw_coverage": 0.2663732240559655,
+      "cases": "Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; South Africa",
+      "unique_coverage": 0.01566249356827526
+     },
+     {
+      "term": "EDU*~NOPOV*~NOCM*FOOD*~INCL",
+      "pattern": "10010",
+      "consistency": 0.9341842035572666,
+      "raw_coverage": 0.16721252025570335,
+      "cases": "Uganda",
+      "unique_coverage": 0.07135628474576418
+     }
+    ],
+    "n_tied_models": 1,
+    "consistency": 0.8936596630446031,
+    "coverage": 0.5796119795449375
+   },
+   "parsimonious": {
+    "terms": [
+     {
+      "term": "EDU*FOOD",
+      "pattern": "1--1-",
+      "consistency": 0.8479598274810922,
+      "raw_coverage": 0.5081576698678554,
+      "cases": "Congo, Rep.; Ghana; Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; South Africa; Tanzania; Uganda; Zambia",
+      "unique_coverage": 0.24178444581188996
+     },
+     {
+      "term": "NOPOV*FOOD*INCL",
+      "pattern": "-1-11",
+      "consistency": 0.8275744522340966,
+      "raw_coverage": 0.36232424276910463,
+      "cases": "Gambia, The; Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; Senegal; South Africa",
+      "unique_coverage": 0.09595101871313906
+     },
+     {
+      "term": "EDU*NOPOV*INCL",
+      "pattern": "11--1",
+      "consistency": 0.9127087233799375,
+      "raw_coverage": 0.3260942515964787,
+      "cases": "Comoros; Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; South Africa",
+      "unique_coverage": 0.059721027540513165
+     }
+    ],
+    "n_tied_models": 2,
+    "consistency": 0.7893117767514658,
+    "coverage": 0.6638297161215078
+   }
+  },
+  "necessity": [
+   {
+    "condition": "EDU",
+    "consistency": 0.7140451360247664,
+    "coverage": 0.6701696951555225
+   },
+   {
+    "condition": "~EDU",
+    "consistency": 0.4940165116837395,
+    "coverage": 0.4198989461224461
+   },
+   {
+    "condition": "NOPOV",
+    "consistency": 0.6086683023277867,
+    "coverage": 0.6292700216269695
+   },
+   {
+    "condition": "~NOPOV",
+    "consistency": 0.57987253848541,
+    "coverage": 0.45490150157982523
+   },
+   {
+    "condition": "NOCM",
+    "consistency": 0.7963123622063617,
+    "coverage": 0.6639612135124241
+   },
+   {
+    "condition": "~NOCM",
+    "consistency": 0.41174089030560024,
+    "coverage": 0.39489985226341556
+   },
+   {
+    "condition": "FOOD",
+    "consistency": 0.6479679458608537,
+    "coverage": 0.6222024309398998
+   },
+   {
+    "condition": "~FOOD",
+    "consistency": 0.576476302520296,
+    "coverage": 0.48016810489452405
+   },
+   {
+    "condition": "INCL",
+    "consistency": 0.6560793447318214,
+    "coverage": 0.6570710612542012
+   },
+   {
+    "condition": "~INCL",
+    "consistency": 0.5102236428252266,
+    "coverage": 0.4103154057117209
+   }
+  ],
+  "n_cases": 40,
+  "n_positive_rows": 6,
+  "n_remainders": 12
+ },
+ "LOWU5_neg": {
+  "solutions": {
+   "complex": {
+    "terms": [
+     {
+      "term": "~EDU*~NOCM*~INCL",
+      "pattern": "0-0-0",
+      "consistency": 0.8823462341432443,
+      "raw_coverage": 0.4327599732460888,
+      "cases": "Central African Republic; Chad; Guinea; Mozambique; South Sudan; Sudan",
+      "unique_coverage": 0.10646529125964689
+     },
+     {
+      "term": "~EDU*~NOPOV*~NOCM*FOOD",
+      "pattern": "0001-",
+      "consistency": 0.9302415232178068,
+      "raw_coverage": 0.26135393674470164,
+      "cases": "Burkina Faso; Mali; Mozambique; Niger",
+      "unique_coverage": 0.04724702544608233
+     },
+     {
+      "term": "EDU*~NOPOV*~NOCM*~FOOD",
+      "pattern": "1000-",
+      "consistency": 0.8988235675207933,
+      "raw_coverage": 0.24938044900465633,
+      "cases": "Congo, Dem. Rep.; Madagascar; Zimbabwe",
+      "unique_coverage": 0.07160255481505791
+     },
+     {
+      "term": "~EDU*~NOPOV*NOCM*~FOOD",
+      "pattern": "0010-",
+      "consistency": 0.8120998967544986,
+      "raw_coverage": 0.24507549884582566,
+      "cases": "Guinea-Bissau; Sierra Leone",
+      "unique_coverage": 0.05857282907113683
+     },
+     {
+      "term": "~EDU*NOPOV*FOOD*~INCL",
+      "pattern": "01-10",
+      "consistency": 0.9144349252681018,
+      "raw_coverage": 0.21690732196272855,
+      "cases": "C\u00f4te d'Ivoire; Guinea; Togo",
+      "unique_coverage": 0.026452859642168598
+     }
+    ],
+    "n_tied_models": 1,
+    "consistency": 0.8360792520469721,
+    "coverage": 0.674165657105581
+   },
+   "parsimonious": {
+    "terms": [
+     {
+      "term": "~EDU*~INCL",
+      "pattern": "0---0",
+      "consistency": 0.8461674685380096,
+      "raw_coverage": 0.5351345431467769,
+      "cases": "Central African Republic; Chad; C\u00f4te d'Ivoire; Guinea; Mozambique; Sierra Leone; South Sudan; Sudan; Togo",
+      "unique_coverage": 0.08593078876767059
+     },
+     {
+      "term": "~EDU*~NOPOV",
+      "pattern": "00---",
+      "consistency": 0.8428965250690267,
+      "raw_coverage": 0.5025992205632762,
+      "cases": "Burkina Faso; Central African Republic; Chad; Guinea-Bissau; Mali; Mozambique; Niger; Sierra Leone; South Sudan",
+      "unique_coverage": 0.08137593017926573
+     },
+     {
+      "term": "~NOCM*~FOOD",
+      "pattern": "--00-",
+      "consistency": 0.8122418068297828,
+      "raw_coverage": 0.46146881707784154,
+      "cases": "Central African Republic; Chad; Congo, Dem. Rep.; Liberia; Madagascar; South Sudan; Sudan; Zimbabwe",
+      "unique_coverage": 0.11266348403991773
+     }
+    ],
+    "n_tied_models": 1,
+    "consistency": 0.7970776619334161,
+    "coverage": 0.7486545696171076
+   }
+  },
+  "n_positive_rows": 10
+ },
+ "HIUHC": {
+  "solutions": {
+   "complex": {
+    "terms": [
+     {
+      "term": "EDU*NOCM*INCL",
+      "pattern": "1-1-1",
+      "consistency": 0.9379273475560627,
+      "raw_coverage": 0.46632021735127255,
+      "cases": "Comoros; Eswatini; Ghana; Lesotho; Namibia; South Africa; Tanzania",
+      "unique_coverage": 0.2328633973598719
+     },
+     {
+      "term": "EDU*NOPOV*FOOD*INCL",
+      "pattern": "11-11",
+      "consistency": 0.9862051488474326,
+      "raw_coverage": 0.2487640143841603,
+      "cases": "Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; South Africa",
+      "unique_coverage": 0.01530719439275964
+     }
+    ],
+    "n_tied_models": 1,
+    "consistency": 0.9397813552373308,
+    "coverage": 0.4816274117440322
+   },
+   "parsimonious": {
+    "terms": [
+     {
+      "term": "EDU*NOCM*INCL",
+      "pattern": "1-1-1",
+      "consistency": 0.9379273475560627,
+      "raw_coverage": 0.46632021735127255,
+      "cases": "Comoros; Eswatini; Ghana; Lesotho; Namibia; South Africa; Tanzania",
+      "unique_coverage": 0.2328633973598719
+     },
+     {
+      "term": "EDU*NOPOV*FOOD",
+      "pattern": "11-1-",
+      "consistency": 0.8928730748767526,
+      "raw_coverage": 0.318075331546601,
+      "cases": "Namibia; S\u00e3o Tom\u00e9 and Pr\u00edncipe; South Africa",
+      "unique_coverage": 0.08461851155520032
+     }
+    ],
+    "n_tied_models": 5,
+    "consistency": 0.8936801404347322,
+    "coverage": 0.5509387289064729
+   }
+  },
+  "necessity": [
+   {
+    "condition": "EDU",
+    "consistency": 0.7479913822623588,
+    "coverage": 0.7700175520712247
+   },
+   {
+    "condition": "~EDU",
+    "consistency": 0.45854017709405087,
+    "coverage": 0.4274896698051065
+   },
+   {
+    "condition": "NOPOV",
+    "consistency": 0.5561484416675201,
+    "coverage": 0.6306552158075975
+   },
+   {
+    "condition": "~NOPOV",
+    "consistency": 0.6401373504265442,
+    "coverage": 0.5508113828630945
+   },
+   {
+    "condition": "NOCM",
+    "consistency": 0.8014621867035103,
+    "coverage": 0.7329716873839585
+   },
+   {
+    "condition": "~NOCM",
+    "consistency": 0.45337462988452104,
+    "coverage": 0.4769414814482862
+   },
+   {
+    "condition": "FOOD",
+    "consistency": 0.6060250661120872,
+    "coverage": 0.6382835900182233
+   },
+   {
+    "condition": "~FOOD",
+    "consistency": 0.5898112028559652,
+    "coverage": 0.5388523448280137
+   },
+   {
+    "condition": "INCL",
+    "consistency": 0.6461847572794667,
+    "coverage": 0.7098353031692618
+   },
+   {
+    "condition": "~INCL",
+    "consistency": 0.5157114321048486,
+    "coverage": 0.4548926432400817
+   }
+  ],
+  "n_cases": 40,
+  "n_positive_rows": 5,
+  "n_remainders": 12
+ },
+ "HIUHC_neg": {
+  "solutions": {
+   "complex": {
+    "terms": [
+     {
+      "term": "~EDU*~NOCM*~INCL",
+      "pattern": "0-0-0",
+      "consistency": 0.91320022986525,
+      "raw_coverage": 0.4857709953644406,
+      "cases": "Central African Republic; Chad; Ethiopia; Guinea; Mauritania; South Sudan",
+      "unique_coverage": 0.0713278027477593
+     },
+     {
+      "term": "~NOPOV*~NOCM*~FOOD*~INCL",
+      "pattern": "-0000",
+      "consistency": 0.8785746020519273,
+      "raw_coverage": 0.3871847712282191,
+      "cases": "Central African Republic; Chad; Congo, Dem. Rep.; Ethiopia; South Sudan",
+      "unique_coverage": 0.0780984572834936
+     },
+     {
+      "term": "~EDU*~NOPOV*~NOCM*FOOD",
+      "pattern": "0001-",
+      "consistency": 0.9043149906964325,
+      "raw_coverage": 0.27555644573388655,
+      "cases": "Burkina Faso; Mali; Niger",
+      "unique_coverage": 0.07136216910609543
+     },
+     {
+      "term": "~EDU*NOPOV*FOOD*~INCL",
+      "pattern": "01-10",
+      "consistency": 0.9925393093420228,
+      "raw_coverage": 0.25534457933218047,
+      "cases": "C\u00f4te d'Ivoire; Guinea; Togo",
+      "unique_coverage": 0.046346878135144834
+     }
+    ],
+    "n_tied_models": 1,
+    "consistency": 0.8826895024668281,
+    "coverage": 0.6815784998891746
+   },
+   "parsimonious": {
+    "terms": [
+     {
+      "term": "~EDU*~NOCM",
+      "pattern": "0-0--",
+      "consistency": 0.8520432499723749,
+      "raw_coverage": 0.6054099029067782,
+      "cases": "Burkina Faso; Central African Republic; Chad; Ethiopia; Guinea; Mali; Mauritania; Niger; South Sudan",
+      "unique_coverage": 0.21369904334501846
+     },
+     {
+      "term": "~NOCM*~FOOD*~INCL",
+      "pattern": "--000",
+      "consistency": 0.8900371647696754,
+      "raw_coverage": 0.4718659357893267,
+      "cases": "Central African Republic; Chad; Congo, Dem. Rep.; Ethiopia; Mauritania; South Sudan",
+      "unique_coverage": 0.06116929759898829
+     },
+     {
+      "term": "NOCM*FOOD*~INCL",
+      "pattern": "--110",
+      "consistency": 0.7639434956360999,
+      "raw_coverage": 0.2302922854027554,
+      "cases": "C\u00f4te d'Ivoire; Togo",
+      "unique_coverage": 0.066450056756159
+     }
+    ],
+    "n_tied_models": 4,
+    "consistency": 0.7951461588353512,
+    "coverage": 0.7604326521618687
+   }
+  },
+  "n_positive_rows": 7
+ }
+}

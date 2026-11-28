@@ -1,0 +1,108 @@
+{
+ "n": 48,
+ "pop_total": 1321.6380199999999,
+ "n_qca": 40,
+ "top_gradients": [
+  {
+   "stratifier": "Food insecurity",
+   "outcome": "Maternal mortality",
+   "rel_gap": 114.7,
+   "lo": 51.2,
+   "hi": 168.0
+  },
+  {
+   "stratifier": "Child marriage",
+   "outcome": "Adolescent births",
+   "rel_gap": 95.6,
+   "lo": 57.6,
+   "hi": 128.7
+  },
+  {
+   "stratifier": "Extreme poverty",
+   "outcome": "Tuberculosis incidence",
+   "rel_gap": 92.0,
+   "lo": 24.8,
+   "hi": 162.3
+  },
+  {
+   "stratifier": "Female schooling",
+   "outcome": "Maternal mortality",
+   "rel_gap": 89.7,
+   "lo": 24.0,
+   "hi": 147.7
+  },
+  {
+   "stratifier": "Political exclusion",
+   "outcome": "Financial hardship",
+   "rel_gap": 83.0,
+   "lo": 18.8,
+   "hi": 148.2
+  },
+  {
+   "stratifier": "Female schooling",
+   "outcome": "Under-five mortality",
+   "rel_gap": 79.1,
+   "lo": 34.4,
+   "hi": 120.5
+  },
+  {
+   "stratifier": "Child marriage",
+   "outcome": "Under-five mortality",
+   "rel_gap": 75.4,
+   "lo": 41.9,
+   "hi": 101.9
+  },
+  {
+   "stratifier": "Food insecurity",
+   "outcome": "Tuberculosis incidence",
+   "rel_gap": 72.1,
+   "lo": -6.8,
+   "hi": 142.1
+  },
+  {
+   "stratifier": "Child marriage",
+   "outcome": "Maternal mortality",
+   "rel_gap": 70.9,
+   "lo": 13.2,
+   "hi": 120.5
+  },
+  {
+   "stratifier": "Child marriage",
+   "outcome": "Family planning satisfied",
+   "rel_gap": 70.5,
+   "lo": 23.6,
+   "hi": 113.0
+  },
+  {
+   "stratifier": "Food insecurity",
+   "outcome": "Under-five mortality",
+   "rel_gap": 70.3,
+   "lo": 19.1,
+   "hi": 117.5
+  },
+  {
+   "stratifier": "Extreme poverty",
+   "outcome": "Under-five mortality",
+   "rel_gap": 70.2,
+   "lo": 27.5,
+   "hi": 113.0
+  }
+ ],
+ "n_sig": 37,
+ "n_sig_pos": 35,
+ "n_cells": 55,
+ "sig_by_strat": {
+  "Child marriage": 7,
+  "Extreme poverty": 7,
+  "Female schooling": 7,
+  "Food insecurity": 6,
+  "Political exclusion": 8
+ },
+ "median_rel_by_strat": {
+  "Child marriage": 48.4,
+  "Extreme poverty": 49.6,
+  "Female schooling": 48.0,
+  "Food insecurity": 44.0,
+  "Political exclusion": 41.6
+ }
+}

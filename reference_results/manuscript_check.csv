@@ -1,0 +1,41 @@
+key,description,manuscript,reproduced,tolerance,match
+n_countries,Countries analysed,48.0,48.0,0.0,True
+n_gradients,Gradients estimated (5 determinants x 11 indicators),55.0,55.0,0.0,True
+n_sig,Statistically significant gradients,37.0,37.0,0.0,True
+n_sig_pos,Significant gradients disadvantaging the disadvantaged end,35.0,35.0,0.0,True
+u5mr_min,"Under-five mortality gradient, lowest (% of mean)",56.0,55.5379,0.5,True
+u5mr_max,"Under-five mortality gradient, highest (% of mean)",79.0,79.1031,0.5,True
+mmr_min,"Maternal mortality gradient, lowest (% of mean)",69.0,69.0926,0.5,True
+mmr_max,"Maternal mortality gradient, highest (% of mean; food insecurity)",115.0,114.7296,0.5,True
+abr_childmar,Adolescent births gradient by child marriage (% of mean),96.0,95.6384,0.5,True
+sci_min,"Service coverage gradient, lowest (% of mean)",26.0,25.5218,0.5,True
+sci_max,"Service coverage gradient, highest (% of mean)",58.0,57.683,0.5,True
+dtp3_min,"Immunisation gradient, lowest (% of mean)",5.0,4.558,0.5,True
+dtp3_max,"Immunisation gradient, highest (% of mean)",21.0,20.7889,0.5,True
+finhard_excl,Financial hardship gradient by political exclusion (% of mean),83.0,82.9897,0.5,True
+pw_corr,Correlation of equal- and population-weighted gradients,0.81,0.812,0.005,True
+nigeria_pop_share,Nigeria's share of regional population (%),18.0,17.9722,0.5,True
+n_qca,Countries with complete fsQCA data,40.0,40.0,0.0,True
+nec_max_lowu5,Highest necessity consistency for low under-five mortality (low child marriage),0.8,0.7963,0.005,True
+lowu5_n_terms,Sufficient configurations for low under-five mortality,5.0,5.0,0.0,True
+lowu5_cons,"Solution consistency, low under-five mortality",0.89,0.8937,0.005,True
+lowu5_cov,"Solution coverage, low under-five mortality",0.58,0.5796,0.005,True
+hiuhc_cons,"Solution consistency, high service coverage",0.94,0.9398,0.005,True
+hiuhc_cov,"Solution coverage, high service coverage",0.48,0.4816,0.005,True
+hiuhc_b1_cons,Consistency of EDU*NOCM*INCL (high service coverage),0.94,0.9379,0.005,True
+hiuhc_b1_uniq,Unique coverage of EDU*NOCM*INCL (high service coverage),0.23,0.2329,0.005,True
+neg_lowu5_cons,"Parsimonious solution consistency, high under-five mortality",0.8,0.7971,0.005,True
+neg_lowu5_cov,"Parsimonious solution coverage, high under-five mortality",0.75,0.7487,0.005,True
+mmr_met,Countries that have met the maternal mortality target,3.0,3.0,0.0,True
+mmr_more_than_double,Countries needing more than double the recent pace (maternal mortality),45.0,45.0,0.0,True
+mmr_median_arr,"Median required annual rate of reduction, maternal mortality (%)",19.6,19.5883,0.05,True
+u5mr_met,Countries that have met the under-five mortality target,4.0,4.0,0.0,True
+u5mr_more_than_double,Countries needing more than double the recent pace (under-five mortality),32.0,32.0,0.0,True
+u5mr_more_than_double_pop,Population share of those countries (%),78.0,78.4385,0.5,True
+u5mr_median_arr,"Median required annual rate of reduction, under-five mortality (%)",12.0,11.9548,0.05,True
+u5mr_arr_cm_high,"Median required rate, high child marriage tercile (%)",15.7,15.6754,0.05,True
+u5mr_arr_cm_low,"Median required rate, low child marriage tercile (%)",7.0,7.0407,0.05,True
+u5mr_arr_fs_low,"Median required rate, low female schooling tercile (%)",14.7,14.7276,0.05,True
+u5mr_arr_fs_high,"Median required rate, high female schooling tercile (%)",5.7,5.7243,0.05,True
+u5mr_rho_min,Smallest absolute correlation of determinants with required rate (under-five),0.4,0.3961,0.005,True
+u5mr_rho_max,Largest absolute correlation of determinants with required rate (under-five),0.54,0.5374,0.005,True

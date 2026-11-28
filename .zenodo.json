@@ -1,0 +1,16 @@
+{
+  "title": "sdg3-social-gradients-policy: data and code for 'Leaving no one behind before 2030' (Journal of Public Health Policy)",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "publication_date": "2026-11-28",
+  "description": "Compiled country dataset (48 World Bank Sub-Saharan African economies, 17 variables), codebook, analysis code and reproduction tests for social gradients (slope index of inequality with bootstrap confidence intervals), fuzzy-set qualitative comparative analysis and 2030 required rates of reduction for the health Sustainable Development Goal.",
+  "creators": [
+    {"name": "Raji, Saheed A.", "affiliation": "Fire/EMS Department, Prince George's County, Maryland, United States", "orcid": "0000-0002-5890-5414"},
+    {"name": "Oladimeji, Abolade", "affiliation": "Samford University, Birmingham, Alabama, United States", "orcid": "0000-0003-2028-2191"},
+    {"name": "Demehin, Michael", "affiliation": "London School of Science and Technology, Birmingham, United Kingdom", "orcid": "0000-0002-2713-9219"},
+    {"name": "Wunude, Emmanuel", "affiliation": "University of Lagos, Lagos, Nigeria", "orcid": "0000-0002-2246-0414"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["Social determinants of health", "Sustainable Development Goals", "health equity", "slope index of inequality", "fsQCA", "Sub-Saharan Africa"]
+}
